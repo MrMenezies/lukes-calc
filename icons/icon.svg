@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b5057"/><stop offset="1" stop-color="#212328"/></linearGradient>
+<linearGradient id="shell" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#eeeeed"/><stop offset="1" stop-color="#d3d5d7"/></linearGradient>
+<linearGradient id="lcd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c3cab3"/><stop offset="1" stop-color="#aeb69e"/></linearGradient>
+</defs><rect width="512" height="512" rx="112" fill="url(#bg)"/><rect x="114.4" y="29.439999999999998" width="283.2" height="453.12" rx="51.919999999999995" fill="url(#shell)" stroke="#b4b6b9" stroke-width="3.54"/>
+<rect x="145.08" y="69.56" width="221.83999999999997" height="127.44" rx="16.52" fill="#c3c5c7"/>
+<rect x="156.88" y="81.35999999999999" width="198.23999999999998" height="103.83999999999999" rx="7.08" fill="url(#lcd)"/>
+<text x="340.96000000000004" y="168.67999999999998" font-family="DejaVu Sans" font-weight="bold" font-size="61.36" text-anchor="end" fill="#1b2118" fill-opacity=".85">√2</text>
+<rect x="171.04000000000002" y="95.52" width="63.72" height="8.26" rx="3.54" fill="#1b2118" fill-opacity=".55"/>
+<rect x="140.36" y="232.39999999999998" width="47.199999999999996" height="35.4" rx="9.44" fill="#9fa2a6"/>
+<rect x="201.72" y="232.39999999999998" width="47.199999999999996" height="35.4" rx="9.44" fill="#9fa2a6"/>
+<rect x="263.08" y="232.39999999999998" width="47.199999999999996" height="35.4" rx="9.44" fill="#b9d531"/>
+<rect x="324.44" y="232.39999999999998" width="47.199999999999996" height="35.4" rx="9.44" fill="#b9d531"/>
+<rect x="140.36" y="284.32" width="47.199999999999996" height="35.4" rx="9.44" fill="#9fa2a6"/>
+<rect x="201.72" y="284.32" width="47.199999999999996" height="35.4" rx="9.44" fill="#9fa2a6"/>
+<rect x="263.08" y="284.32" width="47.199999999999996" height="35.4" rx="9.44" fill="#9fa2a6"/>
+<rect x="324.44" y="284.32" width="47.199999999999996" height="35.4" rx="9.44" fill="#9fa2a6"/>
+<rect x="140.36" y="336.24" width="47.199999999999996" height="35.4" rx="9.44" fill="#9fa2a6"/>
+<rect x="201.72" y="336.24" width="47.199999999999996" height="35.4" rx="9.44" fill="#9fa2a6"/>
+<rect x="263.08" y="336.24" width="47.199999999999996" height="35.4" rx="9.44" fill="#9fa2a6"/>
+<rect x="324.44" y="336.24" width="47.199999999999996" height="35.4" rx="9.44" fill="#9fa2a6"/>
+<rect x="140.36" y="388.15999999999997" width="47.199999999999996" height="35.4" rx="9.44" fill="#9fa2a6"/>
+<rect x="201.72" y="388.15999999999997" width="47.199999999999996" height="35.4" rx="9.44" fill="#9fa2a6"/>
+<rect x="263.08" y="388.15999999999997" width="47.199999999999996" height="35.4" rx="9.44" fill="#9fa2a6"/>
+<rect x="324.44" y="388.15999999999997" width="47.199999999999996" height="35.4" rx="9.44" fill="#7d8086"/></svg>
